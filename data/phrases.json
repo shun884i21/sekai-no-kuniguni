@@ -1,0 +1,1793 @@
+[
+  {
+    "code": "JP",
+    "lang": "日本語",
+    "bcp47": "ja",
+    "hello": "こんにちは",
+    "helloKana": "こんにちは",
+    "thanks": "ありがとう",
+    "thanksKana": "ありがとう"
+  },
+  {
+    "code": "CN",
+    "lang": "中国語",
+    "bcp47": "zh",
+    "hello": "你好",
+    "helloKana": "ニーハオ",
+    "thanks": "谢谢",
+    "thanksKana": "シェイシェイ"
+  },
+  {
+    "code": "KR",
+    "lang": "韓国語",
+    "bcp47": "ko",
+    "hello": "안녕하세요",
+    "helloKana": "アンニョンハセヨ",
+    "thanks": "감사합니다",
+    "thanksKana": "カムサハムニダ"
+  },
+  {
+    "code": "KP",
+    "lang": "朝鮮語",
+    "bcp47": "ko",
+    "hello": "안녕하십니까",
+    "helloKana": "アンニョンハシムニカ",
+    "thanks": "고맙습니다",
+    "thanksKana": "コマプスムニダ"
+  },
+  {
+    "code": "TW",
+    "lang": "中国語",
+    "bcp47": "zh",
+    "hello": "你好",
+    "helloKana": "ニーハオ",
+    "thanks": "謝謝",
+    "thanksKana": "シェイシェイ"
+  },
+  {
+    "code": "MN",
+    "lang": "モンゴル語",
+    "bcp47": "mn",
+    "hello": "Сайн байна уу",
+    "helloKana": "サイン バイノー",
+    "thanks": "Баярлалаа",
+    "thanksKana": "バヤルララー"
+  },
+  {
+    "code": "ID",
+    "lang": "インドネシア語",
+    "bcp47": "id",
+    "hello": "Halo",
+    "helloKana": "ハロー",
+    "thanks": "Terima kasih",
+    "thanksKana": "トゥリマ カシ"
+  },
+  {
+    "code": "TH",
+    "lang": "タイ語",
+    "bcp47": "th",
+    "hello": "สวัสดี",
+    "helloKana": "サワッディー",
+    "thanks": "ขอบคุณ",
+    "thanksKana": "コープクン"
+  },
+  {
+    "code": "VN",
+    "lang": "ベトナム語",
+    "bcp47": "vi",
+    "hello": "Xin chào",
+    "helloKana": "シンチャオ",
+    "thanks": "Cảm ơn",
+    "thanksKana": "カムオン"
+  },
+  {
+    "code": "PH",
+    "lang": "フィリピノ語",
+    "bcp47": "fil",
+    "hello": "Kumusta",
+    "helloKana": "クムスタ",
+    "thanks": "Salamat",
+    "thanksKana": "サラマット"
+  },
+  {
+    "code": "MY",
+    "lang": "マレー語",
+    "bcp47": "ms",
+    "hello": "Apa khabar",
+    "helloKana": "アパ カバール",
+    "thanks": "Terima kasih",
+    "thanksKana": "トゥリマ カシ"
+  },
+  {
+    "code": "SG",
+    "lang": "英語",
+    "bcp47": "en",
+    "hello": "Hello",
+    "helloKana": "ハロー",
+    "thanks": "Thank you",
+    "thanksKana": "サンキュー"
+  },
+  {
+    "code": "MM",
+    "lang": "ミャンマー語",
+    "bcp47": "my",
+    "hello": "မင်္ဂလာပါ",
+    "helloKana": "ミンガラーバー",
+    "thanks": "ကျေးဇူးတင်ပါတယ်",
+    "thanksKana": "チェーズーティンバーデー"
+  },
+  {
+    "code": "KH",
+    "lang": "クメール語",
+    "bcp47": "km",
+    "hello": "សួស្តី",
+    "helloKana": "スオスダイ",
+    "thanks": "អរគុណ",
+    "thanksKana": "オークン"
+  },
+  {
+    "code": "LA",
+    "lang": "ラオス語",
+    "bcp47": "lo",
+    "hello": "ສະບາຍດີ",
+    "helloKana": "サバイディー",
+    "thanks": "ຂອບໃຈ",
+    "thanksKana": "コープチャイ"
+  },
+  {
+    "code": "BN",
+    "lang": "マレー語",
+    "bcp47": "ms",
+    "hello": "Apa khabar",
+    "helloKana": "アパ カバール",
+    "thanks": "Terima kasih",
+    "thanksKana": "トゥリマ カシ"
+  },
+  {
+    "code": "TL",
+    "lang": "テトゥン語",
+    "bcp47": "tet",
+    "hello": "Olá",
+    "helloKana": "オラ",
+    "thanks": "Obrigadu",
+    "thanksKana": "オブリガードゥ"
+  },
+  {
+    "code": "IN",
+    "lang": "ヒンディー語",
+    "bcp47": "hi",
+    "hello": "नमस्ते",
+    "helloKana": "ナマステ",
+    "thanks": "धन्यवाद",
+    "thanksKana": "ダンニャワード"
+  },
+  {
+    "code": "PK",
+    "lang": "ウルドゥー語",
+    "bcp47": "ur",
+    "hello": "السلام علیکم",
+    "helloKana": "アッサラーム アレイクム",
+    "thanks": "شکریہ",
+    "thanksKana": "シュクリヤ"
+  },
+  {
+    "code": "BD",
+    "lang": "ベンガル語",
+    "bcp47": "bn",
+    "hello": "নমস্কার",
+    "helloKana": "ノモシュカール",
+    "thanks": "ধন্যবাদ",
+    "thanksKana": "ドンノバード"
+  },
+  {
+    "code": "LK",
+    "lang": "シンハラ語",
+    "bcp47": "si",
+    "hello": "ආයුබෝවන්",
+    "helloKana": "アーユボーワン",
+    "thanks": "ස්තූතියි",
+    "thanksKana": "ストゥーティ"
+  },
+  {
+    "code": "NP",
+    "lang": "ネパール語",
+    "bcp47": "ne",
+    "hello": "नमस्ते",
+    "helloKana": "ナマステ",
+    "thanks": "धन्यवाद",
+    "thanksKana": "ダンネバード"
+  },
+  {
+    "code": "BT",
+    "lang": "ゾンカ語",
+    "bcp47": "dz",
+    "hello": "ཀུ་ཟུ་གཟང་པོ་ལགས།",
+    "helloKana": "クズザンポラ",
+    "thanks": "བཀའ་དྲིན་ཆེ།",
+    "thanksKana": "カディンチェ"
+  },
+  {
+    "code": "MV",
+    "lang": "ディベヒ語",
+    "bcp47": "dv",
+    "hello": "އައްސަލާމު ޢަލައިކުމް",
+    "helloKana": "アッサラーム アライクム",
+    "thanks": "ޝުކުރިއްޔާ",
+    "thanksKana": "シュクリヤー"
+  },
+  {
+    "code": "AF",
+    "lang": "ダリー語",
+    "bcp47": "fa",
+    "hello": "سلام",
+    "helloKana": "サラーム",
+    "thanks": "تشکر",
+    "thanksKana": "タシャッコル"
+  },
+  {
+    "code": "KZ",
+    "lang": "カザフ語",
+    "bcp47": "kk",
+    "hello": "Сәлеметсіз бе",
+    "helloKana": "サレメトシズ ベ",
+    "thanks": "Рахмет",
+    "thanksKana": "ラフメット"
+  },
+  {
+    "code": "UZ",
+    "lang": "ウズベク語",
+    "bcp47": "uz",
+    "hello": "Salom",
+    "helloKana": "サロム",
+    "thanks": "Rahmat",
+    "thanksKana": "ラフマット"
+  },
+  {
+    "code": "KG",
+    "lang": "キルギス語",
+    "bcp47": "ky",
+    "hello": "Салам",
+    "helloKana": "サラム",
+    "thanks": "Рахмат",
+    "thanksKana": "ラフマット"
+  },
+  {
+    "code": "TJ",
+    "lang": "タジク語",
+    "bcp47": "tg",
+    "hello": "Салом",
+    "helloKana": "サロム",
+    "thanks": "Раҳмат",
+    "thanksKana": "ラフマット"
+  },
+  {
+    "code": "TM",
+    "lang": "トルクメン語",
+    "bcp47": "tk",
+    "hello": "Salam",
+    "helloKana": "サラム",
+    "thanks": "Sag boluň",
+    "thanksKana": "サグ ボルン"
+  },
+  {
+    "code": "SA",
+    "lang": "アラビア語",
+    "bcp47": "ar",
+    "hello": "مرحبا",
+    "helloKana": "マルハバ",
+    "thanks": "شكرا",
+    "thanksKana": "シュクラン"
+  },
+  {
+    "code": "AE",
+    "lang": "アラビア語",
+    "bcp47": "ar",
+    "hello": "مرحبا",
+    "helloKana": "マルハバ",
+    "thanks": "شكرا",
+    "thanksKana": "シュクラン"
+  },
+  {
+    "code": "QA",
+    "lang": "アラビア語",
+    "bcp47": "ar",
+    "hello": "مرحبا",
+    "helloKana": "マルハバ",
+    "thanks": "شكرا",
+    "thanksKana": "シュクラン"
+  },
+  {
+    "code": "KW",
+    "lang": "アラビア語",
+    "bcp47": "ar",
+    "hello": "مرحبا",
+    "helloKana": "マルハバ",
+    "thanks": "شكرا",
+    "thanksKana": "シュクラン"
+  },
+  {
+    "code": "BH",
+    "lang": "アラビア語",
+    "bcp47": "ar",
+    "hello": "مرحبا",
+    "helloKana": "マルハバ",
+    "thanks": "شكرا",
+    "thanksKana": "シュクラン"
+  },
+  {
+    "code": "OM",
+    "lang": "アラビア語",
+    "bcp47": "ar",
+    "hello": "مرحبا",
+    "helloKana": "マルハバ",
+    "thanks": "شكرا",
+    "thanksKana": "シュクラン"
+  },
+  {
+    "code": "YE",
+    "lang": "アラビア語",
+    "bcp47": "ar",
+    "hello": "مرحبا",
+    "helloKana": "マルハバ",
+    "thanks": "شكرا",
+    "thanksKana": "シュクラン"
+  },
+  {
+    "code": "IQ",
+    "lang": "アラビア語",
+    "bcp47": "ar",
+    "hello": "مرحبا",
+    "helloKana": "マルハバ",
+    "thanks": "شكرا",
+    "thanksKana": "シュクラン"
+  },
+  {
+    "code": "IR",
+    "lang": "ペルシア語",
+    "bcp47": "fa",
+    "hello": "سلام",
+    "helloKana": "サラーム",
+    "thanks": "ممنون",
+    "thanksKana": "マムヌーン"
+  },
+  {
+    "code": "IL",
+    "lang": "ヘブライ語",
+    "bcp47": "he",
+    "hello": "שלום",
+    "helloKana": "シャローム",
+    "thanks": "תודה",
+    "thanksKana": "トダ"
+  },
+  {
+    "code": "PS",
+    "lang": "アラビア語",
+    "bcp47": "ar",
+    "hello": "مرحبا",
+    "helloKana": "マルハバ",
+    "thanks": "شكرا",
+    "thanksKana": "シュクラン"
+  },
+  {
+    "code": "JO",
+    "lang": "アラビア語",
+    "bcp47": "ar",
+    "hello": "مرحبا",
+    "helloKana": "マルハバ",
+    "thanks": "شكرا",
+    "thanksKana": "シュクラン"
+  },
+  {
+    "code": "LB",
+    "lang": "アラビア語",
+    "bcp47": "ar",
+    "hello": "مرحبا",
+    "helloKana": "マルハバ",
+    "thanks": "شكرا",
+    "thanksKana": "シュクラン"
+  },
+  {
+    "code": "SY",
+    "lang": "アラビア語",
+    "bcp47": "ar",
+    "hello": "مرحبا",
+    "helloKana": "マルハバ",
+    "thanks": "شكرا",
+    "thanksKana": "シュクラン"
+  },
+  {
+    "code": "TR",
+    "lang": "トルコ語",
+    "bcp47": "tr",
+    "hello": "Merhaba",
+    "helloKana": "メルハバ",
+    "thanks": "Teşekkür ederim",
+    "thanksKana": "テシェッキュル エデリム"
+  },
+  {
+    "code": "AU",
+    "lang": "英語",
+    "bcp47": "en",
+    "hello": "Hello",
+    "helloKana": "ハロー",
+    "thanks": "Thank you",
+    "thanksKana": "サンキュー"
+  },
+  {
+    "code": "NZ",
+    "lang": "英語",
+    "bcp47": "en",
+    "hello": "Hello",
+    "helloKana": "ハロー",
+    "thanks": "Thank you",
+    "thanksKana": "サンキュー"
+  },
+  {
+    "code": "PG",
+    "lang": "トク・ピシン語",
+    "bcp47": "tpi",
+    "hello": "Gude",
+    "helloKana": "グデ",
+    "thanks": "Tenkyu",
+    "thanksKana": "テンキュー"
+  },
+  {
+    "code": "FJ",
+    "lang": "フィジー語",
+    "bcp47": "fj",
+    "hello": "Bula",
+    "helloKana": "ブラ",
+    "thanks": "Vinaka",
+    "thanksKana": "ヴィナカ"
+  },
+  {
+    "code": "SB",
+    "lang": "英語",
+    "bcp47": "en",
+    "hello": "Hello",
+    "helloKana": "ハロー",
+    "thanks": "Thank you",
+    "thanksKana": "サンキュー"
+  },
+  {
+    "code": "VU",
+    "lang": "ビシュラマ語",
+    "bcp47": "bi",
+    "hello": "Halo",
+    "helloKana": "ハロー",
+    "thanks": "Tangkiu",
+    "thanksKana": "タンキュー"
+  },
+  {
+    "code": "WS",
+    "lang": "サモア語",
+    "bcp47": "sm",
+    "hello": "Talofa",
+    "helloKana": "タロファ",
+    "thanks": "Fa'afetai",
+    "thanksKana": "ファアフェタイ"
+  },
+  {
+    "code": "TO",
+    "lang": "トンガ語",
+    "bcp47": "to",
+    "hello": "Mālō e lelei",
+    "helloKana": "マーロー エ レレイ",
+    "thanks": "Mālō 'aupito",
+    "thanksKana": "マーロー アウピト"
+  },
+  {
+    "code": "TV",
+    "lang": "ツバル語",
+    "bcp47": "tvl",
+    "hello": "Tālofa",
+    "helloKana": "タロファ",
+    "thanks": "Fakafetai",
+    "thanksKana": "ファカフェタイ"
+  },
+  {
+    "code": "KI",
+    "lang": "キリバス語",
+    "bcp47": "gil",
+    "hello": "Mauri",
+    "helloKana": "マウリ",
+    "thanks": "Ko rabwa",
+    "thanksKana": "コ ラブワ"
+  },
+  {
+    "code": "NR",
+    "lang": "英語",
+    "bcp47": "en",
+    "hello": "Hello",
+    "helloKana": "ハロー",
+    "thanks": "Thank you",
+    "thanksKana": "サンキュー"
+  },
+  {
+    "code": "PW",
+    "lang": "パラオ語",
+    "bcp47": "pau",
+    "hello": "Alii",
+    "helloKana": "アリー",
+    "thanks": "Sulang",
+    "thanksKana": "スラン"
+  },
+  {
+    "code": "FM",
+    "lang": "英語",
+    "bcp47": "en",
+    "hello": "Hello",
+    "helloKana": "ハロー",
+    "thanks": "Thank you",
+    "thanksKana": "サンキュー"
+  },
+  {
+    "code": "MH",
+    "lang": "マーシャル語",
+    "bcp47": "mh",
+    "hello": "Iakwe",
+    "helloKana": "ヤクウェ",
+    "thanks": "Kommol",
+    "thanksKana": "コンモル"
+  },
+  {
+    "code": "CK",
+    "lang": "クック諸島マオリ語",
+    "bcp47": "rar",
+    "hello": "Kia orana",
+    "helloKana": "キア オラナ",
+    "thanks": "Meitaki",
+    "thanksKana": "メイタキ"
+  },
+  {
+    "code": "NU",
+    "lang": "ニウエ語",
+    "bcp47": "niu",
+    "hello": "Fakaalofa lahi atu",
+    "helloKana": "ファカアロファ ラヒ アトゥ",
+    "thanks": "Fakaaue",
+    "thanksKana": "ファカアウエ"
+  },
+  {
+    "code": "GB",
+    "lang": "英語",
+    "bcp47": "en",
+    "hello": "Hello",
+    "helloKana": "ハロー",
+    "thanks": "Thank you",
+    "thanksKana": "サンキュー"
+  },
+  {
+    "code": "IE",
+    "lang": "アイルランド語",
+    "bcp47": "ga",
+    "hello": "Dia duit",
+    "helloKana": "ディア グィッチ",
+    "thanks": "Go raibh maith agat",
+    "thanksKana": "ゴ ロウ マ アガット"
+  },
+  {
+    "code": "FR",
+    "lang": "フランス語",
+    "bcp47": "fr",
+    "hello": "Bonjour",
+    "helloKana": "ボンジュール",
+    "thanks": "Merci",
+    "thanksKana": "メルシー"
+  },
+  {
+    "code": "DE",
+    "lang": "ドイツ語",
+    "bcp47": "de",
+    "hello": "Hallo",
+    "helloKana": "ハロー",
+    "thanks": "Danke",
+    "thanksKana": "ダンケ"
+  },
+  {
+    "code": "IT",
+    "lang": "イタリア語",
+    "bcp47": "it",
+    "hello": "Ciao",
+    "helloKana": "チャオ",
+    "thanks": "Grazie",
+    "thanksKana": "グラツィエ"
+  },
+  {
+    "code": "ES",
+    "lang": "スペイン語",
+    "bcp47": "es",
+    "hello": "Hola",
+    "helloKana": "オラ",
+    "thanks": "Gracias",
+    "thanksKana": "グラシアス"
+  },
+  {
+    "code": "PT",
+    "lang": "ポルトガル語",
+    "bcp47": "pt",
+    "hello": "Olá",
+    "helloKana": "オラー",
+    "thanks": "Obrigado",
+    "thanksKana": "オブリガード"
+  },
+  {
+    "code": "NL",
+    "lang": "オランダ語",
+    "bcp47": "nl",
+    "hello": "Hallo",
+    "helloKana": "ハロー",
+    "thanks": "Dank je",
+    "thanksKana": "ダンキュ"
+  },
+  {
+    "code": "BE",
+    "lang": "オランダ語",
+    "bcp47": "nl",
+    "hello": "Hallo",
+    "helloKana": "ハロー",
+    "thanks": "Dank je",
+    "thanksKana": "ダンキュ"
+  },
+  {
+    "code": "LU",
+    "lang": "ルクセンブルク語",
+    "bcp47": "lb",
+    "hello": "Moien",
+    "helloKana": "モイエン",
+    "thanks": "Merci",
+    "thanksKana": "メルシー"
+  },
+  {
+    "code": "IS",
+    "lang": "アイスランド語",
+    "bcp47": "is",
+    "hello": "Halló",
+    "helloKana": "ハロー",
+    "thanks": "Takk",
+    "thanksKana": "タック"
+  },
+  {
+    "code": "NO",
+    "lang": "ノルウェー語",
+    "bcp47": "no",
+    "hello": "Hei",
+    "helloKana": "ハイ",
+    "thanks": "Takk",
+    "thanksKana": "タック"
+  },
+  {
+    "code": "SE",
+    "lang": "スウェーデン語",
+    "bcp47": "sv",
+    "hello": "Hej",
+    "helloKana": "ヘイ",
+    "thanks": "Tack",
+    "thanksKana": "タック"
+  },
+  {
+    "code": "FI",
+    "lang": "フィンランド語",
+    "bcp47": "fi",
+    "hello": "Hei",
+    "helloKana": "ヘイ",
+    "thanks": "Kiitos",
+    "thanksKana": "キートス"
+  },
+  {
+    "code": "DK",
+    "lang": "デンマーク語",
+    "bcp47": "da",
+    "hello": "Hej",
+    "helloKana": "ハイ",
+    "thanks": "Tak",
+    "thanksKana": "タック"
+  },
+  {
+    "code": "AT",
+    "lang": "ドイツ語",
+    "bcp47": "de",
+    "hello": "Grüß Gott",
+    "helloKana": "グリュース ゴット",
+    "thanks": "Danke",
+    "thanksKana": "ダンケ"
+  },
+  {
+    "code": "CH",
+    "lang": "ドイツ語",
+    "bcp47": "de",
+    "hello": "Grüezi",
+    "helloKana": "グリュエツィ",
+    "thanks": "Danke",
+    "thanksKana": "ダンケ"
+  },
+  {
+    "code": "LI",
+    "lang": "ドイツ語",
+    "bcp47": "de",
+    "hello": "Hallo",
+    "helloKana": "ハロー",
+    "thanks": "Danke",
+    "thanksKana": "ダンケ"
+  },
+  {
+    "code": "MC",
+    "lang": "フランス語",
+    "bcp47": "fr",
+    "hello": "Bonjour",
+    "helloKana": "ボンジュール",
+    "thanks": "Merci",
+    "thanksKana": "メルシー"
+  },
+  {
+    "code": "AD",
+    "lang": "カタルーニャ語",
+    "bcp47": "ca",
+    "hello": "Hola",
+    "helloKana": "オラ",
+    "thanks": "Gràcies",
+    "thanksKana": "グラシアス"
+  },
+  {
+    "code": "SM",
+    "lang": "イタリア語",
+    "bcp47": "it",
+    "hello": "Ciao",
+    "helloKana": "チャオ",
+    "thanks": "Grazie",
+    "thanksKana": "グラツィエ"
+  },
+  {
+    "code": "VA",
+    "lang": "ラテン語",
+    "bcp47": "la",
+    "hello": "Salve",
+    "helloKana": "サルヴェ",
+    "thanks": "Gratias",
+    "thanksKana": "グラティアス"
+  },
+  {
+    "code": "MT",
+    "lang": "マルタ語",
+    "bcp47": "mt",
+    "hello": "Merħba",
+    "helloKana": "メルフバ",
+    "thanks": "Grazzi",
+    "thanksKana": "グラッツィ"
+  },
+  {
+    "code": "GR",
+    "lang": "ギリシャ語",
+    "bcp47": "el",
+    "hello": "Γεια σας",
+    "helloKana": "ヤーサス",
+    "thanks": "Ευχαριστώ",
+    "thanksKana": "エフハリスト"
+  },
+  {
+    "code": "EE",
+    "lang": "エストニア語",
+    "bcp47": "et",
+    "hello": "Tere",
+    "helloKana": "テレ",
+    "thanks": "Aitäh",
+    "thanksKana": "アイテ"
+  },
+  {
+    "code": "LV",
+    "lang": "ラトビア語",
+    "bcp47": "lv",
+    "hello": "Sveiki",
+    "helloKana": "スヴェイキ",
+    "thanks": "Paldies",
+    "thanksKana": "パルディエス"
+  },
+  {
+    "code": "LT",
+    "lang": "リトアニア語",
+    "bcp47": "lt",
+    "hello": "Labas",
+    "helloKana": "ラバス",
+    "thanks": "Ačiū",
+    "thanksKana": "アーチュー"
+  },
+  {
+    "code": "PL",
+    "lang": "ポーランド語",
+    "bcp47": "pl",
+    "hello": "Cześć",
+    "helloKana": "チェシチ",
+    "thanks": "Dziękuję",
+    "thanksKana": "ジェンクイェ"
+  },
+  {
+    "code": "CZ",
+    "lang": "チェコ語",
+    "bcp47": "cs",
+    "hello": "Ahoj",
+    "helloKana": "アホイ",
+    "thanks": "Děkuji",
+    "thanksKana": "ジェクイ"
+  },
+  {
+    "code": "SK",
+    "lang": "スロバキア語",
+    "bcp47": "sk",
+    "hello": "Ahoj",
+    "helloKana": "アホイ",
+    "thanks": "Ďakujem",
+    "thanksKana": "ジャクイェム"
+  },
+  {
+    "code": "HU",
+    "lang": "ハンガリー語",
+    "bcp47": "hu",
+    "hello": "Szia",
+    "helloKana": "シア",
+    "thanks": "Köszönöm",
+    "thanksKana": "クスヌム"
+  },
+  {
+    "code": "CY",
+    "lang": "ギリシャ語",
+    "bcp47": "el",
+    "hello": "Γεια σας",
+    "helloKana": "ヤーサス",
+    "thanks": "Ευχαριστώ",
+    "thanksKana": "エフハリスト"
+  },
+  {
+    "code": "AL",
+    "lang": "アルバニア語",
+    "bcp47": "sq",
+    "hello": "Përshëndetje",
+    "helloKana": "ペルシェンデティエ",
+    "thanks": "Faleminderit",
+    "thanksKana": "ファレミンデリット"
+  },
+  {
+    "code": "MK",
+    "lang": "マケドニア語",
+    "bcp47": "mk",
+    "hello": "Здраво",
+    "helloKana": "ズドラヴォ",
+    "thanks": "Благодарам",
+    "thanksKana": "ブラゴダラム"
+  },
+  {
+    "code": "RS",
+    "lang": "セルビア語",
+    "bcp47": "sr",
+    "hello": "Здраво",
+    "helloKana": "ズドラヴォ",
+    "thanks": "Хвала",
+    "thanksKana": "フヴァラ"
+  },
+  {
+    "code": "ME",
+    "lang": "モンテネグロ語",
+    "bcp47": "cnr",
+    "hello": "Zdravo",
+    "helloKana": "ズドラヴォ",
+    "thanks": "Hvala",
+    "thanksKana": "フヴァラ"
+  },
+  {
+    "code": "BA",
+    "lang": "ボスニア語",
+    "bcp47": "bs",
+    "hello": "Zdravo",
+    "helloKana": "ズドラヴォ",
+    "thanks": "Hvala",
+    "thanksKana": "フヴァラ"
+  },
+  {
+    "code": "HR",
+    "lang": "クロアチア語",
+    "bcp47": "hr",
+    "hello": "Bok",
+    "helloKana": "ボク",
+    "thanks": "Hvala",
+    "thanksKana": "フヴァラ"
+  },
+  {
+    "code": "SI",
+    "lang": "スロベニア語",
+    "bcp47": "sl",
+    "hello": "Živjo",
+    "helloKana": "ジヴィヨ",
+    "thanks": "Hvala",
+    "thanksKana": "フヴァラ"
+  },
+  {
+    "code": "XK",
+    "lang": "アルバニア語",
+    "bcp47": "sq",
+    "hello": "Përshëndetje",
+    "helloKana": "ペルシェンデティエ",
+    "thanks": "Faleminderit",
+    "thanksKana": "ファレミンデリット"
+  },
+  {
+    "code": "BG",
+    "lang": "ブルガリア語",
+    "bcp47": "bg",
+    "hello": "Здравей",
+    "helloKana": "ズドラヴェイ",
+    "thanks": "Благодаря",
+    "thanksKana": "ブラゴダリャ"
+  },
+  {
+    "code": "RO",
+    "lang": "ルーマニア語",
+    "bcp47": "ro",
+    "hello": "Bună ziua",
+    "helloKana": "ブナ ジウア",
+    "thanks": "Mulțumesc",
+    "thanksKana": "ムルツメスク"
+  },
+  {
+    "code": "MD",
+    "lang": "ルーマニア語",
+    "bcp47": "ro",
+    "hello": "Bună ziua",
+    "helloKana": "ブナ ジウア",
+    "thanks": "Mulțumesc",
+    "thanksKana": "ムルツメスク"
+  },
+  {
+    "code": "UA",
+    "lang": "ウクライナ語",
+    "bcp47": "uk",
+    "hello": "Привіт",
+    "helloKana": "プリヴィート",
+    "thanks": "Дякую",
+    "thanksKana": "ジャクユ"
+  },
+  {
+    "code": "BY",
+    "lang": "ベラルーシ語",
+    "bcp47": "be",
+    "hello": "Прывітанне",
+    "helloKana": "プリヴィタンネ",
+    "thanks": "Дзякуй",
+    "thanksKana": "ジャクイ"
+  },
+  {
+    "code": "RU",
+    "lang": "ロシア語",
+    "bcp47": "ru",
+    "hello": "Здравствуйте",
+    "helloKana": "ズドラーストヴィチェ",
+    "thanks": "Спасибо",
+    "thanksKana": "スパシーバ"
+  },
+  {
+    "code": "GE",
+    "lang": "ジョージア語",
+    "bcp47": "ka",
+    "hello": "გამარჯობა",
+    "helloKana": "ガマルジョバ",
+    "thanks": "მადლობა",
+    "thanksKana": "マドロバ"
+  },
+  {
+    "code": "AM",
+    "lang": "アルメニア語",
+    "bcp47": "hy",
+    "hello": "Բարև",
+    "helloKana": "バレヴ",
+    "thanks": "Շնորհակալություն",
+    "thanksKana": "シュノラカルティユン"
+  },
+  {
+    "code": "AZ",
+    "lang": "アゼルバイジャン語",
+    "bcp47": "az",
+    "hello": "Salam",
+    "helloKana": "サラム",
+    "thanks": "Təşəkkür edirəm",
+    "thanksKana": "テシェッキュル エディレム"
+  },
+  {
+    "code": "EG",
+    "lang": "アラビア語",
+    "bcp47": "ar",
+    "hello": "مرحبا",
+    "helloKana": "マルハバ",
+    "thanks": "شكرا",
+    "thanksKana": "シュクラン"
+  },
+  {
+    "code": "LY",
+    "lang": "アラビア語",
+    "bcp47": "ar",
+    "hello": "مرحبا",
+    "helloKana": "マルハバ",
+    "thanks": "شكرا",
+    "thanksKana": "シュクラン"
+  },
+  {
+    "code": "TN",
+    "lang": "アラビア語",
+    "bcp47": "ar",
+    "hello": "مرحبا",
+    "helloKana": "マルハバ",
+    "thanks": "شكرا",
+    "thanksKana": "シュクラン"
+  },
+  {
+    "code": "DZ",
+    "lang": "アラビア語",
+    "bcp47": "ar",
+    "hello": "مرحبا",
+    "helloKana": "マルハバ",
+    "thanks": "شكرا",
+    "thanksKana": "シュクラン"
+  },
+  {
+    "code": "MA",
+    "lang": "アラビア語",
+    "bcp47": "ar",
+    "hello": "مرحبا",
+    "helloKana": "マルハバ",
+    "thanks": "شكرا",
+    "thanksKana": "シュクラン"
+  },
+  {
+    "code": "SD",
+    "lang": "アラビア語",
+    "bcp47": "ar",
+    "hello": "مرحبا",
+    "helloKana": "マルハバ",
+    "thanks": "شكرا",
+    "thanksKana": "シュクラン"
+  },
+  {
+    "code": "SS",
+    "lang": "英語",
+    "bcp47": "en",
+    "hello": "Hello",
+    "helloKana": "ハロー",
+    "thanks": "Thank you",
+    "thanksKana": "サンキュー"
+  },
+  {
+    "code": "NG",
+    "lang": "英語",
+    "bcp47": "en",
+    "hello": "Hello",
+    "helloKana": "ハロー",
+    "thanks": "Thank you",
+    "thanksKana": "サンキュー"
+  },
+  {
+    "code": "BJ",
+    "lang": "フランス語",
+    "bcp47": "fr",
+    "hello": "Bonjour",
+    "helloKana": "ボンジュール",
+    "thanks": "Merci",
+    "thanksKana": "メルシー"
+  },
+  {
+    "code": "TG",
+    "lang": "フランス語",
+    "bcp47": "fr",
+    "hello": "Bonjour",
+    "helloKana": "ボンジュール",
+    "thanks": "Merci",
+    "thanksKana": "メルシー"
+  },
+  {
+    "code": "GH",
+    "lang": "英語",
+    "bcp47": "en",
+    "hello": "Hello",
+    "helloKana": "ハロー",
+    "thanks": "Thank you",
+    "thanksKana": "サンキュー"
+  },
+  {
+    "code": "CI",
+    "lang": "フランス語",
+    "bcp47": "fr",
+    "hello": "Bonjour",
+    "helloKana": "ボンジュール",
+    "thanks": "Merci",
+    "thanksKana": "メルシー"
+  },
+  {
+    "code": "LR",
+    "lang": "英語",
+    "bcp47": "en",
+    "hello": "Hello",
+    "helloKana": "ハロー",
+    "thanks": "Thank you",
+    "thanksKana": "サンキュー"
+  },
+  {
+    "code": "SL",
+    "lang": "英語",
+    "bcp47": "en",
+    "hello": "Hello",
+    "helloKana": "ハロー",
+    "thanks": "Thank you",
+    "thanksKana": "サンキュー"
+  },
+  {
+    "code": "GN",
+    "lang": "フランス語",
+    "bcp47": "fr",
+    "hello": "Bonjour",
+    "helloKana": "ボンジュール",
+    "thanks": "Merci",
+    "thanksKana": "メルシー"
+  },
+  {
+    "code": "GW",
+    "lang": "ポルトガル語",
+    "bcp47": "pt",
+    "hello": "Olá",
+    "helloKana": "オラー",
+    "thanks": "Obrigado",
+    "thanksKana": "オブリガード"
+  },
+  {
+    "code": "SN",
+    "lang": "ウォロフ語",
+    "bcp47": "wo",
+    "hello": "Nanga def",
+    "helloKana": "ナンガ デフ",
+    "thanks": "Jërëjëf",
+    "thanksKana": "ジェレジェフ"
+  },
+  {
+    "code": "GM",
+    "lang": "英語",
+    "bcp47": "en",
+    "hello": "Hello",
+    "helloKana": "ハロー",
+    "thanks": "Thank you",
+    "thanksKana": "サンキュー"
+  },
+  {
+    "code": "ML",
+    "lang": "フランス語",
+    "bcp47": "fr",
+    "hello": "Bonjour",
+    "helloKana": "ボンジュール",
+    "thanks": "Merci",
+    "thanksKana": "メルシー"
+  },
+  {
+    "code": "BF",
+    "lang": "フランス語",
+    "bcp47": "fr",
+    "hello": "Bonjour",
+    "helloKana": "ボンジュール",
+    "thanks": "Merci",
+    "thanksKana": "メルシー"
+  },
+  {
+    "code": "MR",
+    "lang": "アラビア語",
+    "bcp47": "ar",
+    "hello": "مرحبا",
+    "helloKana": "マルハバ",
+    "thanks": "شكرا",
+    "thanksKana": "シュクラン"
+  },
+  {
+    "code": "NE",
+    "lang": "フランス語",
+    "bcp47": "fr",
+    "hello": "Bonjour",
+    "helloKana": "ボンジュール",
+    "thanks": "Merci",
+    "thanksKana": "メルシー"
+  },
+  {
+    "code": "TD",
+    "lang": "フランス語",
+    "bcp47": "fr",
+    "hello": "Bonjour",
+    "helloKana": "ボンジュール",
+    "thanks": "Merci",
+    "thanksKana": "メルシー"
+  },
+  {
+    "code": "CV",
+    "lang": "ポルトガル語",
+    "bcp47": "pt",
+    "hello": "Olá",
+    "helloKana": "オラー",
+    "thanks": "Obrigado",
+    "thanksKana": "オブリガード"
+  },
+  {
+    "code": "ST",
+    "lang": "ポルトガル語",
+    "bcp47": "pt",
+    "hello": "Olá",
+    "helloKana": "オラー",
+    "thanks": "Obrigado",
+    "thanksKana": "オブリガード"
+  },
+  {
+    "code": "CM",
+    "lang": "フランス語",
+    "bcp47": "fr",
+    "hello": "Bonjour",
+    "helloKana": "ボンジュール",
+    "thanks": "Merci",
+    "thanksKana": "メルシー"
+  },
+  {
+    "code": "CF",
+    "lang": "フランス語",
+    "bcp47": "fr",
+    "hello": "Bonjour",
+    "helloKana": "ボンジュール",
+    "thanks": "Merci",
+    "thanksKana": "メルシー"
+  },
+  {
+    "code": "GQ",
+    "lang": "スペイン語",
+    "bcp47": "es",
+    "hello": "Hola",
+    "helloKana": "オラ",
+    "thanks": "Gracias",
+    "thanksKana": "グラシアス"
+  },
+  {
+    "code": "GA",
+    "lang": "フランス語",
+    "bcp47": "fr",
+    "hello": "Bonjour",
+    "helloKana": "ボンジュール",
+    "thanks": "Merci",
+    "thanksKana": "メルシー"
+  },
+  {
+    "code": "CG",
+    "lang": "フランス語",
+    "bcp47": "fr",
+    "hello": "Bonjour",
+    "helloKana": "ボンジュール",
+    "thanks": "Merci",
+    "thanksKana": "メルシー"
+  },
+  {
+    "code": "CD",
+    "lang": "リンガラ語",
+    "bcp47": "ln",
+    "hello": "Mbote",
+    "helloKana": "ムボテ",
+    "thanks": "Matondo",
+    "thanksKana": "マトンド"
+  },
+  {
+    "code": "ET",
+    "lang": "アムハラ語",
+    "bcp47": "am",
+    "hello": "ሰላም",
+    "helloKana": "セラム",
+    "thanks": "አመሰግናለሁ",
+    "thanksKana": "アメセグナレフ"
+  },
+  {
+    "code": "ER",
+    "lang": "ティグリニャ語",
+    "bcp47": "ti",
+    "hello": "ሰላም",
+    "helloKana": "セラム",
+    "thanks": "የቐንየለይ",
+    "thanksKana": "イェケンイェレイ"
+  },
+  {
+    "code": "DJ",
+    "lang": "フランス語",
+    "bcp47": "fr",
+    "hello": "Bonjour",
+    "helloKana": "ボンジュール",
+    "thanks": "Merci",
+    "thanksKana": "メルシー"
+  },
+  {
+    "code": "SO",
+    "lang": "ソマリ語",
+    "bcp47": "so",
+    "hello": "Iska warran",
+    "helloKana": "イスカ ワッラン",
+    "thanks": "Mahadsanid",
+    "thanksKana": "マハドサニード"
+  },
+  {
+    "code": "KE",
+    "lang": "スワヒリ語",
+    "bcp47": "sw",
+    "hello": "Jambo",
+    "helloKana": "ジャンボ",
+    "thanks": "Asante",
+    "thanksKana": "アサンテ"
+  },
+  {
+    "code": "UG",
+    "lang": "ガンダ語",
+    "bcp47": "lg",
+    "hello": "Oli otya",
+    "helloKana": "オリ オチャ",
+    "thanks": "Weebale",
+    "thanksKana": "ウェーバレ"
+  },
+  {
+    "code": "TZ",
+    "lang": "スワヒリ語",
+    "bcp47": "sw",
+    "hello": "Jambo",
+    "helloKana": "ジャンボ",
+    "thanks": "Asante",
+    "thanksKana": "アサンテ"
+  },
+  {
+    "code": "RW",
+    "lang": "キニヤルワンダ語",
+    "bcp47": "rw",
+    "hello": "Muraho",
+    "helloKana": "ムラホ",
+    "thanks": "Murakoze",
+    "thanksKana": "ムラコゼ"
+  },
+  {
+    "code": "BI",
+    "lang": "キルンディ語",
+    "bcp47": "rn",
+    "hello": "Amahoro",
+    "helloKana": "アマホロ",
+    "thanks": "Murakoze",
+    "thanksKana": "ムラコゼ"
+  },
+  {
+    "code": "AO",
+    "lang": "ポルトガル語",
+    "bcp47": "pt",
+    "hello": "Olá",
+    "helloKana": "オラー",
+    "thanks": "Obrigado",
+    "thanksKana": "オブリガード"
+  },
+  {
+    "code": "ZM",
+    "lang": "英語",
+    "bcp47": "en",
+    "hello": "Hello",
+    "helloKana": "ハロー",
+    "thanks": "Thank you",
+    "thanksKana": "サンキュー"
+  },
+  {
+    "code": "MW",
+    "lang": "チェワ語",
+    "bcp47": "ny",
+    "hello": "Moni",
+    "helloKana": "モニ",
+    "thanks": "Zikomo",
+    "thanksKana": "ジコモ"
+  },
+  {
+    "code": "MZ",
+    "lang": "ポルトガル語",
+    "bcp47": "pt",
+    "hello": "Olá",
+    "helloKana": "オラー",
+    "thanks": "Obrigado",
+    "thanksKana": "オブリガード"
+  },
+  {
+    "code": "ZW",
+    "lang": "ショナ語",
+    "bcp47": "sn",
+    "hello": "Mhoro",
+    "helloKana": "ムホロ",
+    "thanks": "Maita basa",
+    "thanksKana": "マイタ バサ"
+  },
+  {
+    "code": "BW",
+    "lang": "ツワナ語",
+    "bcp47": "tn",
+    "hello": "Dumela",
+    "helloKana": "ドゥメラ",
+    "thanks": "Ke a leboga",
+    "thanksKana": "ケ ア レボガ"
+  },
+  {
+    "code": "NA",
+    "lang": "英語",
+    "bcp47": "en",
+    "hello": "Hello",
+    "helloKana": "ハロー",
+    "thanks": "Thank you",
+    "thanksKana": "サンキュー"
+  },
+  {
+    "code": "ZA",
+    "lang": "ズールー語",
+    "bcp47": "zu",
+    "hello": "Sawubona",
+    "helloKana": "サウボナ",
+    "thanks": "Ngiyabonga",
+    "thanksKana": "ンギヤボンガ"
+  },
+  {
+    "code": "LS",
+    "lang": "セソト語",
+    "bcp47": "st",
+    "hello": "Lumela",
+    "helloKana": "ドゥメラ",
+    "thanks": "Kea leboha",
+    "thanksKana": "ケア レボハ"
+  },
+  {
+    "code": "SZ",
+    "lang": "スワティ語",
+    "bcp47": "ss",
+    "hello": "Sawubona",
+    "helloKana": "サウボナ",
+    "thanks": "Ngiyabonga",
+    "thanksKana": "ンギヤボンガ"
+  },
+  {
+    "code": "MG",
+    "lang": "マダガスカル語",
+    "bcp47": "mg",
+    "hello": "Manao ahoana",
+    "helloKana": "マナオ アホアナ",
+    "thanks": "Misaotra",
+    "thanksKana": "ミサオトラ"
+  },
+  {
+    "code": "MU",
+    "lang": "英語",
+    "bcp47": "en",
+    "hello": "Hello",
+    "helloKana": "ハロー",
+    "thanks": "Thank you",
+    "thanksKana": "サンキュー"
+  },
+  {
+    "code": "KM",
+    "lang": "フランス語",
+    "bcp47": "fr",
+    "hello": "Bonjour",
+    "helloKana": "ボンジュール",
+    "thanks": "Merci",
+    "thanksKana": "メルシー"
+  },
+  {
+    "code": "SC",
+    "lang": "セーシェル・クレオール語",
+    "bcp47": "crs",
+    "hello": "Bonzour",
+    "helloKana": "ボンズール",
+    "thanks": "Mersi",
+    "thanksKana": "メルシ"
+  },
+  {
+    "code": "US",
+    "lang": "英語",
+    "bcp47": "en",
+    "hello": "Hello",
+    "helloKana": "ハロー",
+    "thanks": "Thank you",
+    "thanksKana": "サンキュー"
+  },
+  {
+    "code": "CA",
+    "lang": "英語",
+    "bcp47": "en",
+    "hello": "Hello",
+    "helloKana": "ハロー",
+    "thanks": "Thank you",
+    "thanksKana": "サンキュー"
+  },
+  {
+    "code": "MX",
+    "lang": "スペイン語",
+    "bcp47": "es",
+    "hello": "Hola",
+    "helloKana": "オラ",
+    "thanks": "Gracias",
+    "thanksKana": "グラシアス"
+  },
+  {
+    "code": "GT",
+    "lang": "スペイン語",
+    "bcp47": "es",
+    "hello": "Hola",
+    "helloKana": "オラ",
+    "thanks": "Gracias",
+    "thanksKana": "グラシアス"
+  },
+  {
+    "code": "BZ",
+    "lang": "英語",
+    "bcp47": "en",
+    "hello": "Hello",
+    "helloKana": "ハロー",
+    "thanks": "Thank you",
+    "thanksKana": "サンキュー"
+  },
+  {
+    "code": "SV",
+    "lang": "スペイン語",
+    "bcp47": "es",
+    "hello": "Hola",
+    "helloKana": "オラ",
+    "thanks": "Gracias",
+    "thanksKana": "グラシアス"
+  },
+  {
+    "code": "HN",
+    "lang": "スペイン語",
+    "bcp47": "es",
+    "hello": "Hola",
+    "helloKana": "オラ",
+    "thanks": "Gracias",
+    "thanksKana": "グラシアス"
+  },
+  {
+    "code": "NI",
+    "lang": "スペイン語",
+    "bcp47": "es",
+    "hello": "Hola",
+    "helloKana": "オラ",
+    "thanks": "Gracias",
+    "thanksKana": "グラシアス"
+  },
+  {
+    "code": "CR",
+    "lang": "スペイン語",
+    "bcp47": "es",
+    "hello": "Hola",
+    "helloKana": "オラ",
+    "thanks": "Gracias",
+    "thanksKana": "グラシアス"
+  },
+  {
+    "code": "PA",
+    "lang": "スペイン語",
+    "bcp47": "es",
+    "hello": "Hola",
+    "helloKana": "オラ",
+    "thanks": "Gracias",
+    "thanksKana": "グラシアス"
+  },
+  {
+    "code": "CU",
+    "lang": "スペイン語",
+    "bcp47": "es",
+    "hello": "Hola",
+    "helloKana": "オラ",
+    "thanks": "Gracias",
+    "thanksKana": "グラシアス"
+  },
+  {
+    "code": "JM",
+    "lang": "英語",
+    "bcp47": "en",
+    "hello": "Hello",
+    "helloKana": "ハロー",
+    "thanks": "Thank you",
+    "thanksKana": "サンキュー"
+  },
+  {
+    "code": "HT",
+    "lang": "ハイチ・クレオール語",
+    "bcp47": "ht",
+    "hello": "Bonjou",
+    "helloKana": "ボンジュ",
+    "thanks": "Mèsi",
+    "thanksKana": "メスィ"
+  },
+  {
+    "code": "DO",
+    "lang": "スペイン語",
+    "bcp47": "es",
+    "hello": "Hola",
+    "helloKana": "オラ",
+    "thanks": "Gracias",
+    "thanksKana": "グラシアス"
+  },
+  {
+    "code": "BS",
+    "lang": "英語",
+    "bcp47": "en",
+    "hello": "Hello",
+    "helloKana": "ハロー",
+    "thanks": "Thank you",
+    "thanksKana": "サンキュー"
+  },
+  {
+    "code": "BB",
+    "lang": "英語",
+    "bcp47": "en",
+    "hello": "Hello",
+    "helloKana": "ハロー",
+    "thanks": "Thank you",
+    "thanksKana": "サンキュー"
+  },
+  {
+    "code": "TT",
+    "lang": "英語",
+    "bcp47": "en",
+    "hello": "Hello",
+    "helloKana": "ハロー",
+    "thanks": "Thank you",
+    "thanksKana": "サンキュー"
+  },
+  {
+    "code": "GD",
+    "lang": "英語",
+    "bcp47": "en",
+    "hello": "Hello",
+    "helloKana": "ハロー",
+    "thanks": "Thank you",
+    "thanksKana": "サンキュー"
+  },
+  {
+    "code": "VC",
+    "lang": "英語",
+    "bcp47": "en",
+    "hello": "Hello",
+    "helloKana": "ハロー",
+    "thanks": "Thank you",
+    "thanksKana": "サンキュー"
+  },
+  {
+    "code": "LC",
+    "lang": "英語",
+    "bcp47": "en",
+    "hello": "Hello",
+    "helloKana": "ハロー",
+    "thanks": "Thank you",
+    "thanksKana": "サンキュー"
+  },
+  {
+    "code": "DM",
+    "lang": "英語",
+    "bcp47": "en",
+    "hello": "Hello",
+    "helloKana": "ハロー",
+    "thanks": "Thank you",
+    "thanksKana": "サンキュー"
+  },
+  {
+    "code": "AG",
+    "lang": "英語",
+    "bcp47": "en",
+    "hello": "Hello",
+    "helloKana": "ハロー",
+    "thanks": "Thank you",
+    "thanksKana": "サンキュー"
+  },
+  {
+    "code": "KN",
+    "lang": "英語",
+    "bcp47": "en",
+    "hello": "Hello",
+    "helloKana": "ハロー",
+    "thanks": "Thank you",
+    "thanksKana": "サンキュー"
+  },
+  {
+    "code": "BR",
+    "lang": "ポルトガル語",
+    "bcp47": "pt",
+    "hello": "Olá",
+    "helloKana": "オラー",
+    "thanks": "Obrigado",
+    "thanksKana": "オブリガード"
+  },
+  {
+    "code": "AR",
+    "lang": "スペイン語",
+    "bcp47": "es",
+    "hello": "Hola",
+    "helloKana": "オラ",
+    "thanks": "Gracias",
+    "thanksKana": "グラシアス"
+  },
+  {
+    "code": "CL",
+    "lang": "スペイン語",
+    "bcp47": "es",
+    "hello": "Hola",
+    "helloKana": "オラ",
+    "thanks": "Gracias",
+    "thanksKana": "グラシアス"
+  },
+  {
+    "code": "PE",
+    "lang": "スペイン語",
+    "bcp47": "es",
+    "hello": "Hola",
+    "helloKana": "オラ",
+    "thanks": "Gracias",
+    "thanksKana": "グラシアス"
+  },
+  {
+    "code": "BO",
+    "lang": "スペイン語",
+    "bcp47": "es",
+    "hello": "Hola",
+    "helloKana": "オラ",
+    "thanks": "Gracias",
+    "thanksKana": "グラシアス"
+  },
+  {
+    "code": "EC",
+    "lang": "スペイン語",
+    "bcp47": "es",
+    "hello": "Hola",
+    "helloKana": "オラ",
+    "thanks": "Gracias",
+    "thanksKana": "グラシアス"
+  },
+  {
+    "code": "CO",
+    "lang": "スペイン語",
+    "bcp47": "es",
+    "hello": "Hola",
+    "helloKana": "オラ",
+    "thanks": "Gracias",
+    "thanksKana": "グラシアス"
+  },
+  {
+    "code": "VE",
+    "lang": "スペイン語",
+    "bcp47": "es",
+    "hello": "Hola",
+    "helloKana": "オラ",
+    "thanks": "Gracias",
+    "thanksKana": "グラシアス"
+  },
+  {
+    "code": "GY",
+    "lang": "英語",
+    "bcp47": "en",
+    "hello": "Hello",
+    "helloKana": "ハロー",
+    "thanks": "Thank you",
+    "thanksKana": "サンキュー"
+  },
+  {
+    "code": "SR",
+    "lang": "オランダ語",
+    "bcp47": "nl",
+    "hello": "Hallo",
+    "helloKana": "ハロー",
+    "thanks": "Dank je",
+    "thanksKana": "ダンキュ"
+  },
+  {
+    "code": "PY",
+    "lang": "グアラニー語",
+    "bcp47": "gn",
+    "hello": "Mba'éichapa",
+    "helloKana": "ンバエイチャパ",
+    "thanks": "Aguyje",
+    "thanksKana": "アグイジェ"
+  },
+  {
+    "code": "UY",
+    "lang": "スペイン語",
+    "bcp47": "es",
+    "hello": "Hola",
+    "helloKana": "オラ",
+    "thanks": "Gracias",
+    "thanksKana": "グラシアス"
+  }
+]

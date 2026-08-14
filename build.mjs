@@ -77,6 +77,60 @@ try {
   errors.push(`rates.json: ${e.message}`);
 }
 
+// 挨拶フレーズデータの結合
+try {
+  const phr = JSON.parse(fs.readFileSync(DATA('phrases.json'), 'utf8'));
+  if (!Array.isArray(phr)) throw new Error('配列でない');
+  if (phr.length !== new Set(phr.map(p => p.code)).size) errors.push('phrases.json: code重複');
+  const pmap = new Map(phr.map(p => [p.code, p]));
+  const PH_FIELDS = ['lang', 'bcp47', 'hello', 'helloKana', 'thanks', 'thanksKana'];
+  for (const c of countries) {
+    const p = pmap.get(c.code);
+    if (!p) { errors.push(`phrases.json: ${c.code} が無い`); continue; }
+    for (const k of PH_FIELDS) {
+      if (typeof p[k] !== 'string' || !p[k].trim()) errors.push(`phrases.json: ${c.code} の ${k} が空`);
+    }
+    c.phrases = { lang: p.lang, bcp47: p.bcp47, hello: p.hello, helloKana: p.helloKana, thanks: p.thanks, thanksKana: p.thanksKana };
+  }
+  const knownP = new Set(countries.map(c => c.code));
+  for (const p of phr) if (!knownP.has(p.code)) warns.push(`phrases.json: 余分なcode ${p.code}`);
+} catch (e) {
+  errors.push(`phrases.json: ${e.message}`);
+}
+
+// 友好度データの結合
+try {
+  const fr = JSON.parse(fs.readFileSync(DATA('friendship.json'), 'utf8'));
+  if (!Array.isArray(fr)) throw new Error('配列でない');
+  if (fr.length !== new Set(fr.map(f => f.code)).size) errors.push('friendship.json: code重複');
+  const map = new Map(fr.map(f => [f.code, f]));
+  for (const c of countries) {
+    const f = map.get(c.code);
+    if (!f) { errors.push(`friendship.json: ${c.code} が無い`); continue; }
+    if (c.code === 'JP') {
+      if (f.level !== null) errors.push('friendship.json: JPのlevelはnullであるべき');
+    } else if (!Number.isInteger(f.level) || f.level < 1 || f.level > 10) {
+      errors.push(`friendship.json: ${c.code} のlevel不正（${f.level}）`);
+    }
+    if (typeof f.note !== 'string' || !f.note.trim()) errors.push(`friendship.json: ${c.code} のnote空`);
+    c.friendship = { level: f.level, note: f.note };
+  }
+  const known = new Set(countries.map(c => c.code));
+  for (const f of fr) if (!known.has(f.code)) warns.push(`friendship.json: 余分なcode ${f.code}`);
+} catch (e) {
+  errors.push(`friendship.json: ${e.message}`);
+}
+
+// 地図データの読込・全国カバー検証
+let worldmap = null;
+try {
+  worldmap = JSON.parse(fs.readFileSync(DATA('worldmap.json'), 'utf8'));
+  const covered = new Set([...Object.keys(worldmap.countries), ...Object.keys(worldmap.markers)]);
+  for (const c of countries) if (!covered.has(c.code)) errors.push(`worldmap.json: ${c.code} が地図に無い`);
+} catch (e) {
+  errors.push(`worldmap.json: ${e.message}`);
+}
+
 if (errors.length) {
   console.log('=== エラー ===');
   errors.forEach(e => console.log(' - ' + e));
@@ -88,7 +142,8 @@ if (errors.length) {
 const tpl = fs.readFileSync(path.join(DIR, 'app.template.html'), 'utf8');
 const out = tpl
   .replace('__DATA__', () => JSON.stringify(countries))
-  .replace('__RATES__', () => JSON.stringify(snapshot));
+  .replace('__RATES__', () => JSON.stringify(snapshot))
+  .replace('__MAP__', () => JSON.stringify(worldmap));
 fs.writeFileSync(path.join(DIR, 'index.html'), out, 'utf8');
 
 const byRegion = {};
