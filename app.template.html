@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>世界の国々</title>
+<style>
+:root{
+  --bg:#f2f5f9; --card:#ffffff; --ink:#1c2433; --sub:#66748c;
+  --line:#e3e9f2; --accent:#2f5fd0; --navy:#16265c;
+}
+*{box-sizing:border-box; margin:0; padding:0}
+html{-webkit-text-size-adjust:100%}
+body{
+  background:var(--bg); color:var(--ink);
+  font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic UI","Yu Gothic","Meiryo",system-ui,sans-serif;
+  font-size:15px; line-height:1.6;
+}
+button{font-family:inherit}
+
+/* ---------- header ---------- */
+header{
+  background:linear-gradient(135deg,#14224f 0%,#2b4bad 100%);
+  color:#fff; padding:26px 20px 22px;
+}
+.h-inner{max-width:1200px; margin:0 auto; display:flex; flex-wrap:wrap; align-items:flex-end; gap:10px 24px}
+h1{font-size:26px; letter-spacing:.06em}
+.h-sub{font-size:12.5px; opacity:.82; margin-top:4px}
+.h-count{margin-left:auto; font-size:13px; background:rgba(255,255,255,.14); border:1px solid rgba(255,255,255,.25); padding:6px 14px; border-radius:999px}
+
+/* ---------- toolbar ---------- */
+.toolbar{
+  position:sticky; top:0; z-index:30;
+  background:rgba(242,245,249,.93); backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line); padding:10px 16px;
+}
+.t-inner{max-width:1200px; margin:0 auto; display:flex; flex-direction:column; gap:8px}
+.t-row{display:flex; flex-wrap:wrap; gap:8px; align-items:center}
+#search{
+  flex:1 1 240px; max-width:420px; padding:9px 14px; font-size:15px;
+  border:1px solid var(--line); border-radius:10px; background:#fff; color:var(--ink);
+}
+#search:focus{outline:2px solid var(--accent); outline-offset:-1px}
+#sortSel{
+  padding:8px 10px; border:1px solid var(--line); border-radius:10px;
+  background:#fff; color:var(--ink); font-size:13.5px;
+}
+.chips{display:flex; flex-wrap:wrap; gap:6px}
+.chip{
+  border:1px solid var(--line); background:#fff; color:var(--sub);
+  padding:5px 12px; border-radius:999px; font-size:13px; cursor:pointer; white-space:nowrap;
+}
+.chip.on{background:var(--navy); border-color:var(--navy); color:#fff}
+.t-status{display:flex; flex-wrap:wrap; gap:6px 14px; align-items:center; font-size:12px; color:var(--sub)}
+#rateStatus{display:inline-flex; align-items:center; gap:6px}
+#rateRefresh{
+  border:1px solid var(--line); background:#fff; color:var(--sub); cursor:pointer;
+  border-radius:8px; padding:2px 9px; font-size:12px;
+}
+#rateRefresh:hover{color:var(--accent); border-color:var(--accent)}
+
+/* ---------- grid ---------- */
+main{max-width:1200px; margin:0 auto; padding:16px}
+#grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(164px,1fr)); gap:12px}
+.card{
+  background:var(--card); border:1px solid var(--line); border-radius:14px;
+  padding:14px 10px 12px; text-align:center; cursor:pointer;
+  transition:transform .12s, box-shadow .12s; display:block; width:100%;
+}
+.card:hover{transform:translateY(-2px); box-shadow:0 8px 22px rgba(22,38,92,.10)}
+.flagwrap{height:66px; display:flex; align-items:center; justify-content:center; margin-bottom:9px}
+.flagwrap img{
+  height:62px; width:auto; max-width:100%; border-radius:4px;
+  box-shadow:0 0 0 1px rgba(28,36,51,.10), 0 2px 6px rgba(28,36,51,.14);
+}
+.flagwrap img.noframe{box-shadow:none; border-radius:0}
+.c-name{font-weight:700; font-size:15px}
+.c-en{font-size:11px; color:var(--sub); margin-bottom:6px}
+.c-meta{font-size:11.5px; color:var(--sub)}
+.c-rate{
+  margin-top:7px; display:inline-block; font-size:11.5px; font-weight:600;
+  background:#eef3ff; color:#2f5fd0; border-radius:999px; padding:2px 10px;
+}
+.c-rate.na{background:#f1f3f6; color:#98a3b5; font-weight:500}
+#empty{display:none; text-align:center; color:var(--sub); padding:60px 0; font-size:14px}
+
+/* ---------- modal ---------- */
+#overlay{
+  position:fixed; inset:0; z-index:50; display:none;
+  background:rgba(15,23,42,.55); backdrop-filter:blur(3px);
+  align-items:center; justify-content:center; padding:18px;
+}
+#overlay.show{display:flex}
+#dlg{
+  background:#fff; border-radius:18px; width:min(720px,100%);
+  max-height:min(92dvh,860px); overflow-y:auto; position:relative;
+}
+.d-head{
+  display:flex; gap:18px; align-items:center; padding:24px 26px 18px;
+  border-bottom:1px solid var(--line); flex-wrap:wrap;
+}
+.d-flag img{
+  height:84px; width:auto; max-width:150px; border-radius:6px;
+  box-shadow:0 0 0 1px rgba(28,36,51,.10), 0 3px 10px rgba(28,36,51,.18);
+}
+.d-flag img.noframe{box-shadow:none; border-radius:0}
+.d-names{flex:1; min-width:200px}
+.d-badge{
+  display:inline-block; font-size:11.5px; font-weight:700; border-radius:999px;
+  padding:2px 11px; margin-bottom:6px;
+}
+#dName{font-size:26px; line-height:1.3}
+.d-official{font-size:12.5px; color:var(--sub); margin-top:2px}
+.d-nav{
+  display:flex; align-items:center; gap:6px; margin-left:auto; color:var(--sub); font-size:12px;
+}
+.d-nav button{
+  width:34px; height:34px; border-radius:50%; border:1px solid var(--line);
+  background:#fff; color:var(--ink); font-size:16px; cursor:pointer; line-height:1;
+}
+.d-nav button:hover{border-color:var(--accent); color:var(--accent)}
+#dClose{
+  position:sticky; top:10px; margin-left:calc(100% - 46px); margin-top:10px; margin-bottom:-44px;
+  width:36px; height:36px; border-radius:50%; border:none; background:rgba(28,36,51,.08);
+  font-size:17px; cursor:pointer; color:var(--ink); z-index:5;
+}
+#dClose:hover{background:rgba(28,36,51,.16)}
+.d-body{padding:20px 26px 28px; display:flex; flex-direction:column; gap:22px}
+.sec h3{
+  font-size:13px; color:var(--navy); letter-spacing:.08em; margin-bottom:10px;
+  display:flex; align-items:center; gap:7px;
+}
+.tiles{display:grid; grid-template-columns:repeat(4,1fr); gap:8px}
+.tile{background:#f6f8fc; border-radius:10px; padding:9px 12px}
+.tile .k{font-size:11px; color:var(--sub)}
+.tile .v{font-weight:700; font-size:14.5px; margin-top:1px; overflow-wrap:anywhere}
+
+.moneybox{
+  background:linear-gradient(135deg,#eef3ff,#f5f9ff); border:1px solid #d8e4fb;
+  border-radius:14px; padding:16px 18px;
+}
+.m-name{font-size:13.5px; font-weight:700}
+.m-big{font-size:24px; font-weight:800; color:var(--navy); margin:6px 0 2px; letter-spacing:.01em}
+.m-sub{font-size:12px; color:var(--sub)}
+.cv{
+  display:flex; align-items:center; gap:10px; flex-wrap:wrap;
+  margin-top:14px; padding-top:14px; border-top:1px dashed #c9d8f3;
+}
+.cv-cell{display:flex; align-items:center; gap:7px; background:#fff; border:1px solid #d8e4fb; border-radius:10px; padding:7px 12px}
+.cv-cell input{
+  border:none; outline:none; width:110px; font-size:16px; font-weight:700; color:var(--ink);
+  background:transparent; font-family:inherit;
+}
+.cv-cell span{font-size:13px; color:var(--sub); font-weight:600; white-space:nowrap}
+.cv-eq{font-size:17px; color:var(--sub); font-weight:700}
+.cv-label{width:100%; font-size:11.5px; color:var(--sub)}
+
+.sec p{line-height:1.95; font-size:14.5px}
+.lms{display:grid; grid-template-columns:1fr 1fr; gap:10px}
+.lm{background:#f6f8fc; border-radius:12px; padding:12px 14px}
+.lm .n{font-weight:700; font-size:14px}
+.lm .d{font-size:12.5px; color:var(--sub); margin-top:3px; line-height:1.7}
+.trivia{
+  background:#fff8e1; border-left:4px solid #f0b400; border-radius:0 10px 10px 0;
+  padding:11px 15px; font-size:13.5px; line-height:1.8;
+}
+
+footer{max-width:1200px; margin:0 auto; padding:26px 16px 40px; font-size:11.5px; color:var(--sub); line-height:1.9}
+
+@media (max-width:640px){
+  h1{font-size:21px}
+  .h-count{display:none}
+  #grid{grid-template-columns:repeat(auto-fill,minmax(138px,1fr)); gap:9px}
+  .tiles{grid-template-columns:1fr 1fr}
+  .lms{grid-template-columns:1fr}
+  .d-head{padding:20px 18px 14px; gap:14px}
+  .d-body{padding:16px 18px 24px}
+  #dName{font-size:21px}
+  .d-flag img{height:64px}
+  .m-big{font-size:20px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="h-inner">
+    <div>
+      <h1>🌏 世界の国々</h1>
+      <div class="h-sub">国旗・人口・通貨・歴史・代表的な建物 と、いま日本円でいくらか</div>
+    </div>
+    <div class="h-count" id="hCount"></div>
+  </div>
+</header>
+
+<div class="toolbar">
+  <div class="t-inner">
+    <div class="t-row">
+      <input id="search" type="search" placeholder="国名・首都・通貨で検索（例: うず、ドル、パリ）">
+      <select id="sortSel">
+        <option value="kana">五十音順</option>
+        <option value="popDesc">人口が多い順</option>
+        <option value="popAsc">人口が少ない順</option>
+        <option value="areaDesc">面積が大きい順</option>
+        <option value="rateDesc">通貨が高い順（1単位=円）</option>
+      </select>
+    </div>
+    <div class="t-row"><div class="chips" id="chips"></div></div>
+    <div class="t-status">
+      <span id="shownCount"></span>
+      <span id="rateStatus">レート読込中…</span>
+      <button id="rateRefresh" title="最新レートを取得">↻ レート更新</button>
+    </div>
+  </div>
+</div>
+
+<main>
+  <div id="grid"></div>
+  <div id="empty">条件に合う国が見つかりません</div>
+</main>
+
+<footer>
+  国旗画像: flagcdn.com ／ 為替レート: open.er-api.com（約1日1回更新・目安値です）／ 人口・面積: 2024〜25年推計の概数。<br>
+  このファイルはオフラインでも開けます（その場合、国旗と最新レートは表示されず保存済みレートを使用します）。
+</footer>
+
+<div id="overlay">
+  <div id="dlg" role="dialog" aria-modal="true">
+    <button id="dClose" aria-label="閉じる">✕</button>
+    <div class="d-head">
+      <div class="d-flag"><img id="dFlag" alt=""></div>
+      <div class="d-names">
+        <span class="d-badge" id="dRegion"></span>
+        <div id="dName"></div>
+        <div class="d-official" id="dOfficial"></div>
+      </div>
+      <div class="d-nav">
+        <button id="dPrev" aria-label="前の国">‹</button>
+        <span id="dPos"></span>
+        <button id="dNext" aria-label="次の国">›</button>
+      </div>
+    </div>
+    <div class="d-body">
+      <div class="sec">
+        <h3>📌 基本データ</h3>
+        <div class="tiles">
+          <div class="tile"><div class="k">首都</div><div class="v" id="dCapital"></div></div>
+          <div class="tile"><div class="k">人口</div><div class="v" id="dPop"></div></div>
+          <div class="tile"><div class="k">面積</div><div class="v" id="dArea"></div></div>
+          <div class="tile"><div class="k">主な言語</div><div class="v" id="dLang"></div></div>
+        </div>
+      </div>
+      <div class="sec">
+        <h3>💴 通貨と日本円レート</h3>
+        <div class="moneybox">
+          <div class="m-name" id="dCurName"></div>
+          <div class="m-big" id="dRateBig"></div>
+          <div class="m-sub" id="dRateSub"></div>
+          <div class="cv" id="cvWrap">
+            <div class="cv-label">かんたん両替（数字を入れると自動計算）</div>
+            <div class="cv-cell"><input id="cvLocal" type="number" inputmode="decimal"><span id="cvUnit"></span></div>
+            <span class="cv-eq">=</span>
+            <div class="cv-cell"><input id="cvYen" type="number" inputmode="decimal"><span>円</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="sec">
+        <h3>📜 成り立ち・歴史</h3>
+        <p id="dHistory"></p>
+      </div>
+      <div class="sec">
+        <h3>🏛️ 代表的な建物</h3>
+        <div class="lms" id="dLms"></div>
+      </div>
+      <div class="sec">
+        <div class="trivia" id="dTrivia"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+const COUNTRIES = __DATA__;
+const RATES_FALLBACK = __RATES__;
+const LS_KEY = 'kuniguni_rates_v1';
+const REGIONS = ['アジア','中東','ヨーロッパ','アフリカ','北中米','南米','オセアニア'];
+const REGION_COLORS = {
+  'アジア':'#d9486c','中東':'#b97a14','ヨーロッパ':'#3b66c4','アフリカ':'#2f8f5b',
+  '北中米':'#7a58c9','南米':'#1a9a8d','オセアニア':'#2b93cf'
+};
+
+let rates = null;
+let rateStamp = null;      // Date
+let rateSource = null;     // 'live' | 'cache' | 'embedded'
+let state = {q:'', region:'すべて', sort:'kana'};
+let currentList = [];
+let currentIdx = -1;
+
+const $ = id => document.getElementById(id);
+
+/* ---------- utils ---------- */
+const kataToHira = s => s.replace(/[ァ-ヶ]/g, ch => String.fromCharCode(ch.charCodeAt(0) - 0x60));
+const norm = s => kataToHira(String(s||'').toLowerCase());
+const flagUrl = (code,w) => `https://flagcdn.com/w${w}/${code.toLowerCase()}.png`;
+
+function fmtPop(p){
+  if(p >= 1e8){ const v = p/1e8; return (v>=10 ? Math.round(v) : +v.toFixed(2)) + '億人'; }
+  if(p >= 1e4) return Math.round(p/1e4).toLocaleString('ja-JP') + '万人';
+  return p.toLocaleString('ja-JP') + '人';
+}
+const fmtArea = a => a.toLocaleString('ja-JP') + ' km²';
+function fmtYen(v){
+  const d = v>=1000 ? 0 : v>=100 ? 1 : v>=10 ? 2 : v>=1 ? 2 : 3;
+  return v.toLocaleString('ja-JP',{minimumFractionDigits:0, maximumFractionDigits:d});
+}
+const fmtSig = (v,n=3) => v.toLocaleString('ja-JP',{maximumSignificantDigits:n});
+
+/* rate info: {jpy} | {missing} | {per, u, v} */
+function rateInfo(c){
+  if(!rates) return null;
+  const code = c.currency.code;
+  if(code === 'JPY') return {jpy:true};
+  const r = rates[code];
+  if(!r || r <= 0) return {missing:true};
+  const per = 1 / r;
+  let u = 1;
+  while(per * u < 1 && u < 1000000) u *= 10;
+  return {per, u, v: per * u};
+}
+function chipHtml(c){
+  const ri = rateInfo(c);
+  if(!ri) return '<span class="c-rate na">レート取得中…</span>';
+  if(ri.jpy) return '<span class="c-rate">日本円 (JPY)</span>';
+  if(ri.missing) return '<span class="c-rate na">レート情報なし</span>';
+  const u = ri.u === 1 ? '1' : ri.u.toLocaleString('ja-JP');
+  return `<span class="c-rate">${u} ${c.currency.code} ≈ ${fmtYen(ri.v)}円</span>`;
+}
+
+/* ---------- rates ---------- */
+function applyRates(r, stamp, source){
+  rates = r; rateStamp = stamp; rateSource = source;
+  const t = stamp ? stamp.toLocaleString('ja-JP',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'}) : '';
+  const label = source === 'live' ? `為替レート: ${t} 取得` :
+                source === 'cache' ? `為替レート: ${t} 取得（保存分）` :
+                `為替レート: 内蔵データ（${t} 時点・オフライン）`;
+  $('rateStatus').textContent = label;
+  render();
+  if(currentIdx >= 0 && $('overlay').classList.contains('show')) fillModal(currentList[currentIdx]);
+}
+async function loadRates(force){
+  $('rateStatus').textContent = 'レート取得中…';
+  let cached = null;
+  try{ cached = JSON.parse(localStorage.getItem(LS_KEY) || 'null'); }catch(e){}
+  if(!force && cached && Date.now() - cached.at < 12*3600*1000){
+    applyRates(cached.rates, new Date(cached.at), 'cache');
+    return;
+  }
+  try{
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 6000);
+    const res = await fetch('https://open.er-api.com/v6/latest/JPY', {signal: ctrl.signal});
+    clearTimeout(timer);
+    const j = await res.json();
+    if(j && j.result === 'success' && j.rates){
+      try{ localStorage.setItem(LS_KEY, JSON.stringify({at: Date.now(), rates: j.rates})); }catch(e){}
+      applyRates(j.rates, new Date(), 'live');
+      return;
+    }
+    throw new Error('bad response');
+  }catch(e){
+    if(cached) applyRates(cached.rates, new Date(cached.at), 'cache');
+    else applyRates(RATES_FALLBACK.rates, new Date(RATES_FALLBACK.updated), 'embedded');
+  }
+}
+
+/* ---------- list ---------- */
+function matches(c, q){
+  if(!q) return true;
+  const hay = norm([c.nameJa, c.kana, c.nameEn, c.officialJa, c.capital, c.currency.nameJa, c.currency.code].join(' '));
+  return hay.includes(q);
+}
+function sorter(kind){
+  switch(kind){
+    case 'popDesc': return (a,b) => b.population - a.population;
+    case 'popAsc':  return (a,b) => a.population - b.population;
+    case 'areaDesc':return (a,b) => b.area - a.area;
+    case 'rateDesc':return (a,b) => perYen(b) - perYen(a);
+    default:        return (a,b) => a.kana.localeCompare(b.kana, 'ja');
+  }
+}
+function perYen(c){
+  const ri = rateInfo(c);
+  if(!ri) return -1;
+  if(ri.jpy) return 1;
+  if(ri.missing) return -1;
+  return ri.per;
+}
+function render(){
+  const q = norm(state.q.trim());
+  currentList = COUNTRIES
+    .filter(c => (state.region === 'すべて' || c.region === state.region) && matches(c, q))
+    .sort(sorter(state.sort));
+  const grid = $('grid');
+  grid.innerHTML = currentList.map(c => `
+    <button class="card" data-code="${c.code}">
+      <div class="flagwrap"><img src="${flagUrl(c.code,160)}" srcset="${flagUrl(c.code,320)} 2x"
+        alt="${c.nameJa}の国旗" loading="lazy" decoding="async" class="${c.code==='NP'?'noframe':''}"></div>
+      <div class="c-name">${c.nameJa}</div>
+      <div class="c-en">${c.nameEn}</div>
+      <div class="c-meta">${c.capital}・${fmtPop(c.population)}</div>
+      ${chipHtml(c)}
+    </button>`).join('');
+  $('empty').style.display = currentList.length ? 'none' : 'block';
+  $('shownCount').textContent = `${currentList.length} / ${COUNTRIES.length}カ国を表示`;
+}
+
+/* ---------- modal ---------- */
+let cvPer = null;
+function fillModal(c){
+  if(!c) return;
+  const color = REGION_COLORS[c.region] || '#556';
+  $('dFlag').src = flagUrl(c.code, 320);
+  $('dFlag').srcset = `${flagUrl(c.code,640)} 2x`;
+  $('dFlag').alt = `${c.nameJa}の国旗`;
+  $('dFlag').className = c.code === 'NP' ? 'noframe' : '';
+  const badge = $('dRegion');
+  badge.textContent = c.region;
+  badge.style.color = color;
+  badge.style.background = `color-mix(in srgb, ${color} 13%, white)`;
+  $('dName').textContent = c.nameJa;
+  $('dOfficial').textContent = `${c.officialJa}｜${c.nameEn}`;
+  $('dPos').textContent = `${currentIdx+1} / ${currentList.length}`;
+  $('dCapital').textContent = c.capital;
+  $('dPop').textContent = fmtPop(c.population);
+  $('dArea').textContent = fmtArea(c.area);
+  $('dLang').textContent = c.languages;
+
+  const cur = c.currency;
+  $('dCurName').textContent = `${cur.nameJa}（${cur.code}${cur.symbol && cur.symbol !== cur.code ? '・' + cur.symbol : ''}）`;
+  const ri = rateInfo(c);
+  const wrap = $('cvWrap');
+  cvPer = null;
+  if(!ri){
+    $('dRateBig').textContent = 'レート読込中…';
+    $('dRateSub').textContent = '';
+    wrap.style.display = 'none';
+  }else if(ri.jpy){
+    $('dRateBig').textContent = 'この国の通貨は日本円です';
+    $('dRateSub').textContent = '';
+    wrap.style.display = 'none';
+  }else if(ri.missing){
+    $('dRateBig').textContent = 'レート情報なし';
+    $('dRateSub').textContent = 'この通貨の市場レートは取得できません';
+    wrap.style.display = 'none';
+  }else{
+    cvPer = ri.per;
+    const u = ri.u === 1 ? '1' : ri.u.toLocaleString('ja-JP');
+    $('dRateBig').textContent = `${u} ${cur.code} = ${fmtYen(ri.v)} 円`;
+    $('dRateSub').textContent = `1 ${cur.code} = ${fmtSig(ri.per,4)} 円 ／ 100円 = ${fmtSig(100/ri.per,3)} ${cur.code}`;
+    wrap.style.display = 'flex';
+    $('cvUnit').textContent = cur.code;
+    $('cvYen').value = 1000;
+    $('cvLocal').value = +( (1000/ri.per).toFixed(1000/ri.per >= 100 ? 0 : 2) );
+  }
+  $('dHistory').textContent = c.history;
+  $('dLms').innerHTML = c.landmarks.map(l =>
+    `<div class="lm"><div class="n">🏛 ${l.name}</div><div class="d">${l.desc}</div></div>`).join('');
+  $('dTrivia').textContent = '💡 豆知識: ' + c.trivia;
+}
+function openModal(idx){
+  if(idx < 0 || idx >= currentList.length) return;
+  currentIdx = idx;
+  fillModal(currentList[idx]);
+  $('overlay').classList.add('show');
+  document.body.style.overflow = 'hidden';
+  $('dlg').scrollTop = 0;
+}
+function closeModal(){
+  $('overlay').classList.remove('show');
+  document.body.style.overflow = '';
+  currentIdx = -1;
+}
+function nav(step){
+  if(currentIdx < 0) return;
+  const n = (currentIdx + step + currentList.length) % currentList.length;
+  currentIdx = n;
+  fillModal(currentList[n]);
+  $('dlg').scrollTop = 0;
+}
+
+/* ---------- events ---------- */
+$('grid').addEventListener('click', e => {
+  const b = e.target.closest('[data-code]');
+  if(!b) return;
+  openModal(currentList.findIndex(c => c.code === b.dataset.code));
+});
+$('search').addEventListener('input', e => { state.q = e.target.value; render(); });
+$('sortSel').addEventListener('change', e => { state.sort = e.target.value; render(); });
+$('rateRefresh').addEventListener('click', () => loadRates(true));
+$('dClose').addEventListener('click', closeModal);
+$('dPrev').addEventListener('click', () => nav(-1));
+$('dNext').addEventListener('click', () => nav(1));
+$('overlay').addEventListener('click', e => { if(e.target === e.currentTarget) closeModal(); });
+document.addEventListener('keydown', e => {
+  if(!$('overlay').classList.contains('show')) return;
+  if(e.key === 'Escape') closeModal();
+  else if(e.key === 'ArrowLeft') nav(-1);
+  else if(e.key === 'ArrowRight') nav(1);
+});
+$('cvLocal').addEventListener('input', () => {
+  const x = parseFloat($('cvLocal').value);
+  if(cvPer && isFinite(x)){ const y = x * cvPer; $('cvYen').value = +y.toFixed(y >= 100 ? 0 : 2); }
+});
+$('cvYen').addEventListener('input', () => {
+  const y = parseFloat($('cvYen').value);
+  if(cvPer && isFinite(y)){ const x = y / cvPer; $('cvLocal').value = +x.toFixed(x >= 100 ? 0 : 2); }
+});
+
+/* ---------- chips ---------- */
+function buildChips(){
+  const counts = {};
+  COUNTRIES.forEach(c => counts[c.region] = (counts[c.region]||0) + 1);
+  const wrap = $('chips');
+  const all = ['すべて', ...REGIONS];
+  wrap.innerHTML = all.map(r =>
+    `<button class="chip ${r === state.region ? 'on' : ''}" data-r="${r}">${r}${r === 'すべて' ? '' : ' ' + (counts[r]||0)}</button>`).join('');
+  wrap.querySelectorAll('.chip').forEach(b => b.addEventListener('click', () => {
+    state.region = b.dataset.r;
+    buildChips();
+    render();
+  }));
+}
+
+/* ---------- init ---------- */
+$('hCount').textContent = `${COUNTRIES.length}の国と地域を収録`;
+buildChips();
+render();
+loadRates(false);
+</script>
+</body>
+</html>
