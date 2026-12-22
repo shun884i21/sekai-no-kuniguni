@@ -131,6 +131,19 @@ try {
   errors.push(`worldmap.json: ${e.message}`);
 }
 
+// 地球儀・首都・配色（tools/gen-visual.mjs で生成）と見出しフォント（tools/gen-font.mjs で生成）
+let visual = null, font = '';
+try {
+  visual = JSON.parse(fs.readFileSync(DATA('visual.json'), 'utf8'));
+  for (const c of countries) {
+    if (!visual.capitals[c.code]) errors.push(`visual.json: ${c.code} の首都座標が無い`);
+    if (!visual.palette[c.code]) errors.push(`visual.json: ${c.code} の配色が無い`);
+  }
+  font = fs.readFileSync(DATA('font.css'), 'utf8');
+} catch (e) {
+  errors.push(`visual.json / font.css: ${e.message}`);
+}
+
 if (errors.length) {
   console.log('=== エラー ===');
   errors.forEach(e => console.log(' - ' + e));
@@ -143,7 +156,9 @@ const tpl = fs.readFileSync(path.join(DIR, 'app.template.html'), 'utf8');
 const out = tpl
   .replace('__DATA__', () => JSON.stringify(countries))
   .replace('__RATES__', () => JSON.stringify(snapshot))
-  .replace('__MAP__', () => JSON.stringify(worldmap));
+  .replace('__MAP__', () => JSON.stringify(worldmap))
+  .replace('__VISUAL__', () => JSON.stringify(visual))
+  .replace('/*__FONT__*/', () => font);
 fs.writeFileSync(path.join(DIR, 'index.html'), out, 'utf8');
 
 const byRegion = {};
