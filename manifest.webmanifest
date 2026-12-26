@@ -1,0 +1,16 @@
+{
+  "name": "世界の国々",
+  "short_name": "世界の国々",
+  "description": "199の国と地域をめぐる世界一周パスポート",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d1446",
+  "theme_color": "#0d1446",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

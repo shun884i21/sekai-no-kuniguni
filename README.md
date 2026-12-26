@@ -5,6 +5,7 @@
 ## 使い方
 
 - **index.html をダブルクリックするだけ**（ブラウザで開く。インストール不要）
+- **スマホのアプリにする**: 公開版を Chrome（Android）か Safari（iPhone）で開き、「ホーム画面に置いてアプリにする」を押す。全画面で開き、一度開けば電波がなくても使える（為替は前回の値）
 - **パスポート**: 国のページを開くと入国スタンプが押され、地図と地球儀に色がつく（記録はこの端末のブラウザの localStorage のみ）
 - **国旗クイズ**: 4択10問。正解した国のスタンプは金色になる。「似た国旗ばかり」は配色の近い国を選択肢にする
 - **今日の行き先**: 日替わりの国を地球儀の航路と搭乗券で表示。地球儀はドラッグで回り、国をタップすると開く
@@ -35,6 +36,8 @@
 | `data/visual.json` | 地球儀の輪郭・首都の座標と時刻帯・国旗の配色（`tools/gen-visual.mjs` で生成） |
 | `data/font.css` | 見出しフォント（Dela Gothic One、使う文字だけ。`tools/gen-font.mjs` で生成） |
 | `data/worldmap.json` | 世界地図のSVGパスデータ（Natural Earth 110m由来） |
+| `manifest.webmanifest` / `icons/` | ホーム画面に置くときの名前とアイコン（アイコンは `tools/gen-icons.mjs` で生成） |
+| `sw.js` | オフライン対応。本体はネット優先、国旗は保存済み優先 |
 | `build.mjs` | 検証+結合ビルドスクリプト |
 
 ## データを直したいとき
@@ -55,7 +58,7 @@ cd tools && npm install && node gen-visual.mjs && node gen-font.mjs
 
 ## データ出典・注意
 
-- 国旗画像: flagcdn.com（オンライン時のみ表示）
+- 国旗画像: flagcdn.com（一度表示したもの、アプリとして入れた場合は全部をオフライン用に保存）
 - 首都の座標: GeoNames（CC BY 4.0）／ 地図: Natural Earth ／ フォント: Dela Gothic One（SIL OFL 1.1）
 - 人口・面積: 2024〜25年推計の概数
 - 収録: 国連加盟193カ国 + 台湾・バチカン・コソボ・パレスチナ・クック諸島・ニウエ
